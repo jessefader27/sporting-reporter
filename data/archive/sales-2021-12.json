@@ -1,0 +1,20 @@
+{
+ "collection": "sales",
+ "month": "2021-12",
+ "count": 1,
+ "records": {
+  "luka-don-i_2021-12-18_780000_2018-panini-national-trea-psa-10": {
+   "card": "2018 Panini National Treasures Rookie Patch Auto /99 #127",
+   "date": "2021-12-18",
+   "grade": "PSA 10",
+   "league": "NBA",
+   "player": "Luka Dončić",
+   "playerId": "luka-don-i",
+   "price": 780000,
+   "rc": true,
+   "source": "Sports Illustrated, Nov 11 (Card Ladder data)",
+   "url": "https://www.si.com/collectibles/luka-doncic-card-market-hotter-than-his-jumper-01m6vnrqf178",
+   "venue": "Not stated"
+  }
+ }
+}

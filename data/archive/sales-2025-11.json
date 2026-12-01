@@ -1,0 +1,21 @@
+{
+ "collection": "sales",
+ "month": "2025-11",
+ "count": 1,
+ "records": {
+  "jes-s-made_2025-11_2805_2025-bowman-chrome-sapphire-ed-ungraded": {
+   "card": "2025 Bowman Chrome Sapphire Edition Prospects Auto Black Refractor /10",
+   "cardType": "Prospect card",
+   "date": "2025-11",
+   "datePrecision": "month",
+   "grade": "Ungraded",
+   "league": "MLB",
+   "player": "Jesús Made",
+   "playerId": "jes-s-made",
+   "price": 2805,
+   "source": "Sports Collectors Digest, Mar 24",
+   "url": "https://sportscollectorsdigest.com/pirates-phenom-konnor-griffin-headlines-2026-mlb-prospects-rookie-cards-to-chase",
+   "venue": "eBay"
+  }
+ }
+}
