@@ -1,2 +1,2 @@
-edition: Friday, December 18, 2026
-updated: 2026-12-18
+edition: Saturday, December 19, 2026
+updated: 2026-12-19
