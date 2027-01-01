@@ -1,0 +1,21 @@
+{
+ "collection": "sales",
+ "month": "2025-09",
+ "count": 1,
+ "records": {
+  "arch-manning_2025-09_34160_2024-panini-prizm-draft-picks-psa-10": {
+   "card": "2024 Panini Prizm Draft Picks Rated Prospect Gold Vinyl 1/1",
+   "cardType": "College card",
+   "date": "2025-09",
+   "datePrecision": "month",
+   "grade": "PSA 10",
+   "league": "NFL",
+   "player": "Arch Manning",
+   "playerId": "arch-manning",
+   "price": 34160,
+   "source": "Sports Illustrated via Yahoo Sports (Card Ladder)",
+   "url": "https://sports.yahoo.com/articles/arch-manning-makes-topps-debut-193715915.html",
+   "venue": "Not stated"
+  }
+ }
+}

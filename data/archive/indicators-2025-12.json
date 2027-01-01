@@ -1,0 +1,16 @@
+{
+ "collection": "indicators",
+ "month": "2025-12",
+ "count": 1,
+ "records": {
+  "whatnot_2025-12-31": {
+   "d": "2025-12-31",
+   "name": "Whatnot live sales",
+   "series": "whatnot",
+   "source": "Value Added Resource; ICv2",
+   "unit": "$B per year",
+   "url": "https://www.valueaddedresource.net/whatnot-20-billion-valuation/",
+   "v": 8
+  }
+ }
+}

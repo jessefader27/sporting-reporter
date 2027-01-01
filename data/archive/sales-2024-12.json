@@ -1,0 +1,43 @@
+{
+ "collection": "sales",
+ "month": "2024-12",
+ "count": 3,
+ "records": {
+  "mickey-mantle_2024-12-16_2082_1956-topps-135-psa-4-5": {
+   "card": "1956 Topps #135",
+   "date": "2024-12-16",
+   "grade": "PSA 4.5",
+   "league": "MLB",
+   "player": "Mickey Mantle",
+   "playerId": "mickey-mantle",
+   "price": 2082,
+   "source": "Sports Illustrated Collectibles, Dec 19 (Card Ladder)",
+   "url": "https://sports.yahoo.com/collectibles/articles/5-best-mickey-mantle-baseball-184938042.html",
+   "venue": "Not stated"
+  },
+  "mickey-mantle_2024-12-21_2025_1953-topps-82-psa-1-5": {
+   "card": "1953 Topps #82",
+   "date": "2024-12-21",
+   "grade": "PSA 1.5",
+   "league": "MLB",
+   "player": "Mickey Mantle",
+   "playerId": "mickey-mantle",
+   "price": 2025,
+   "source": "Sports Illustrated Collectibles, Dec 19 (Card Ladder)",
+   "url": "https://sports.yahoo.com/collectibles/articles/5-best-mickey-mantle-baseball-184938042.html",
+   "venue": "Not stated"
+  },
+  "mickey-mantle_2024-12-21_2081_1952-bowman-101-psa-2": {
+   "card": "1952 Bowman #101",
+   "date": "2024-12-21",
+   "grade": "PSA 2",
+   "league": "MLB",
+   "player": "Mickey Mantle",
+   "playerId": "mickey-mantle",
+   "price": 2081,
+   "source": "Sports Illustrated Collectibles, Dec 19 (Card Ladder)",
+   "url": "https://sports.yahoo.com/collectibles/articles/5-best-mickey-mantle-baseball-184938042.html",
+   "venue": "Not stated"
+  }
+ }
+}
