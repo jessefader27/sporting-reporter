@@ -1,2 +1,2 @@
-edition: Friday, January 1, 2027
-updated: 2027-01-01
+edition: Saturday, January 2, 2027
+updated: 2027-01-02
